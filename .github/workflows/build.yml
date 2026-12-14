@@ -53,7 +53,7 @@ jobs:
 
   ios-hongguojian:
     if: ${{ inputs.edition == 'hongguojian' || inputs.edition == 'both' }}
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
